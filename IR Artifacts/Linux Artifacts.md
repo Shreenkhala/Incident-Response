@@ -4,24 +4,8 @@ In an incident response scenario, the following Linux artifacts should be collec
 
 ## Process and Memory Information
 
-# Running Processes
-ps -aux
 
-# Parent-Child Process Trees
-ps -ef --forest
-# or
-pstree -ap
-
-# Memory Dumps
-# Example with gcore for an individual running process:
-gcore -o /secure/forensics/process_dump <PID>
-
-# Active Kernel Modules
-lsmod
-# Detailed module view
-cat /proc/modules
 - Running Processes
-  
 - Parent-Child Process Trees
 - Memory Dumps
 - Active Kernel Modules
